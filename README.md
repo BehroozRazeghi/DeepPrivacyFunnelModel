@@ -30,9 +30,8 @@ In this study, we apply the information-theoretic Privacy Funnel (PF) model to t
 
 ## Learn More
 
-* [Documentation](https://gitlab.idiap.ch/biometric/deep-variational-privacy-funnel/-/blob/master/docs/README.md)
-* [Training Algorithm](https://gitlab.idiap.ch/biometric/deep-variational-privacy-funnel/-/blob/master/docs/DVPFTraining.md)
-* [Paper](https://arxiv.org/pdf/2404.02696)
+* [Documentation](https://github.com/BehroozRazeghi/DeepPrivacyFunnelModel/blob/main/docs/README.md)
+* [Training Algorithm](https://github.com/BehroozRazeghi/DeepPrivacyFunnelModel/blob/main/docs/DVPFTraining.md)
 
 
 ## Setup
@@ -41,7 +40,7 @@ Follow the steps below to set up the project locally:
 
 1. **Clone the Repository:**
     ```bash
-    git clone --recurse-submodules https://gitlab.idiap.ch/biometric/deep-variational-privacy-funnel
+    git clone --recurse-submodules https://github.com/BehroozRazeghi/DeepPrivacyFunnelModel.git
     ```
 
 2. **Navigate to Project Directory:**
