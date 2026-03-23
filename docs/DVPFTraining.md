@@ -10,7 +10,7 @@ The deep variational PF models are trained via a six-step alternating block coor
 
 $$
 \large
-\mathop{\max}_{\boldsymbol{\phi}, \boldsymbol{\theta}, \boldsymbol{\xi}} \; \mathbb{E}_{P_{\mathsf{D}}(\mathbf{X})} \left[ \mathbb{E}_{P_{\boldsymbol{\phi}} (\mathbf{Z} \mid \mathbf{X})} \left[ \log P_{\boldsymbol{\theta}} (\mathbf{X} \! \mid \! \mathbf{Z} ) \right]  \right]-\alpha \; \mathbb{E}_{P_{\mathbf{S}, \mathbf{X}}} \left[  \mathbb{E}_{P_{\boldsymbol{\phi}} \left( \mathbf{Z} \mid \mathbf{X} \right) } \left[ \log P_{\boldsymbol{\xi}}  \left( \mathbf{S} \! \mid \! \mathbf{Z} \right) \right] \right]
+\mathop{\max}_{\boldsymbol{\phi}, \boldsymbol{\theta}, \boldsymbol{\xi}} \mathbb{E}_{P_{\mathsf{D}}(\mathbf{X})} \left[ \mathbb{E}_{P_{\boldsymbol{\phi}} (\mathbf{Z} \mid \mathbf{X})} \left[ \log P_{\boldsymbol{\theta}} (\mathbf{X} \! \mid \! \mathbf{Z} ) \right]  \right]-\alpha   \mathbb{E}_{P_{\mathbf{S}, \mathbf{X}}} \left[  \mathbb{E}_{P_{\boldsymbol{\phi}} \left( \mathbf{Z} \mid \mathbf{X} \right) } \left[ \log P_{\boldsymbol{\xi}}  \left( \mathbf{S} \! \mid \! \mathbf{Z} \right) \right] \right]
 $$
 
 <br>
@@ -25,7 +25,7 @@ $$
 
 $$
 \large
-\mathop{\min}_{\boldsymbol{\eta}}  \quad   \mathbb{E}_{P_{\mathsf{D}}(\mathbf{X})} \left[ \, \mathbb{E}_{P_{\boldsymbol{\phi}}(\mathbf{Z} \mid \mathbf{X})} \left[ - \log D_{\boldsymbol{\eta}} (\mathbf{Z}) \right] \, \right] + \mathbb{E}_{Q_{\boldsymbol{\psi}} (\mathbf{Z})} \left[ \, - \log (1 - D_{\boldsymbol{\eta}} (\mathbf{Z})) \, \right]
+\mathop{\min}_{\boldsymbol{\eta}}  \quad   \mathbb{E}_{P_{\mathsf{D}}(\mathbf{X})} \left[   \mathbb{E}_{P_{\boldsymbol{\phi}}(\mathbf{Z} \mid \mathbf{X})} \left[ - \log D_{\boldsymbol{\eta}} (\mathbf{Z}) \right]   \right] + \mathbb{E}_{Q_{\boldsymbol{\psi}} (\mathbf{Z})} \left[   - \log (1 - D_{\boldsymbol{\eta}} (\mathbf{Z}))   \right]
 $$
 
 <br>
@@ -40,7 +40,7 @@ $$
 
 $$
 \large
-\mathop{\max}_{\boldsymbol{\phi}, \boldsymbol{\psi}}  \quad   \mathbb{E}_{P_{\mathsf{D}}(\mathbf{X})} \left[ \, \mathbb{E}_{P_{\boldsymbol{\phi}}(\mathbf{Z} \mid \mathbf{X})} \left[ - \log D_{\boldsymbol{\eta}} (\mathbf{Z}) \right] \, \right] + \mathbb{E}_{Q_{\boldsymbol{\psi}} (\mathbf{Z})} \left[ \, - \log (1 - D_{\boldsymbol{\eta}} (\mathbf{Z})) \, \right]
+\mathop{\max}_{\boldsymbol{\phi}, \boldsymbol{\psi}}  \quad   \mathbb{E}_{P_{\mathsf{D}}(\mathbf{X})} \left[   \mathbb{E}_{P_{\boldsymbol{\phi}}(\mathbf{Z} \mid \mathbf{X})} \left[ - \log D_{\boldsymbol{\eta}} (\mathbf{Z}) \right]   \right] + \mathbb{E}_{Q_{\boldsymbol{\psi}} (\mathbf{Z})} \left[   - \log (1 - D_{\boldsymbol{\eta}} (\mathbf{Z}))   \right]
 $$
 
 <br>
@@ -55,7 +55,7 @@ $$
 
 $$
 \large
-\mathop{\min}_{\boldsymbol{\omega}}  \quad  \mathbb{E}_{P_{\mathsf{D}}(\mathbf{X})} \left[ \, - \log D_{\boldsymbol{\omega}} (\mathbf{X})  \, \right] + \mathbb{E}_{Q_{\boldsymbol{\psi}} (\mathbf{Z})} \left[ \, - \log \left( 1 - D_{\boldsymbol{\omega}} ( \, g_{\boldsymbol{\theta}}(\mathbf{Z} ) \, ) \right) \, \right]
+\mathop{\min}_{\boldsymbol{\omega}}  \quad  \mathbb{E}_{P_{\mathsf{D}}(\mathbf{X})} \left[   - \log D_{\boldsymbol{\omega}} (\mathbf{X})    \right] + \mathbb{E}_{Q_{\boldsymbol{\psi}} (\mathbf{Z})} \left[   - \log \left( 1 - D_{\boldsymbol{\omega}} (   g_{\boldsymbol{\theta}}(\mathbf{Z} )   ) \right)   \right]
 $$
 
 <br>
@@ -71,8 +71,8 @@ $$
 
 $$
 \large
-\mathop{\max}_{\boldsymbol{\psi}, \boldsymbol{\theta}, \boldsymbol{\xi}}  \quad  \mathbb{E}_{Q_{\boldsymbol{\psi}} (\mathbf{Z})} \left[ \, - \log \left( 1 - D_{\boldsymbol{\omega}} ( \, g_{\boldsymbol{\theta}}(\mathbf{Z} ) \, ) \right) \, \right] + 
-    \mathbb{E}_{Q_{\boldsymbol{\psi}} (\mathbf{Z})} \left[ \, - \log \left( 1 - D_{\boldsymbol{\tau}} ( \, g_{\boldsymbol{\xi}}(\mathbf{Z} ) \, ) \right) \, \right]
+\mathop{\max}_{\boldsymbol{\psi}, \boldsymbol{\theta}, \boldsymbol{\xi}}  \quad  \mathbb{E}_{Q_{\boldsymbol{\psi}} (\mathbf{Z})} \left[   - \log \left( 1 - D_{\boldsymbol{\omega}} (   g_{\boldsymbol{\theta}}(\mathbf{Z} )   ) \right)   \right] + 
+    \mathbb{E}_{Q_{\boldsymbol{\psi}} (\mathbf{Z})} \left[   - \log \left( 1 - D_{\boldsymbol{\tau}} (   g_{\boldsymbol{\xi}}(\mathbf{Z} )   ) \right)   \right]
 $$
 
 <br>
@@ -88,7 +88,7 @@ $$
 
 $$
 \large
-\mathop{\min}_{\boldsymbol{\tau}}  \,  \mathbb{E}_{P_{\mathbf{S}}} \left[ - \log D_{\boldsymbol{\tau}} (\mathbf{S}) \right] + \mathbb{E}_{Q_{\boldsymbol{\psi}} (\mathbf{Z})} \left[ - \log \left( 1 - D_{\boldsymbol{\tau}} ( g_{\boldsymbol{\xi}}(\mathbf{Z} ) ) \right) \right]
+\mathop{\min}_{\boldsymbol{\tau}}     \mathbb{E}_{P_{\mathbf{S}}} \left[ - \log D_{\boldsymbol{\tau}} (\mathbf{S}) \right] + \mathbb{E}_{Q_{\boldsymbol{\psi}} (\mathbf{Z})} \left[ - \log \left( 1 - D_{\boldsymbol{\tau}} ( g_{\boldsymbol{\xi}}(\mathbf{Z} ) ) \right) \right]
 $$
 
 <br>
