@@ -1,0 +1,10 @@
+
+# dataset_full_path: "/idiap/temp/prahimi/exps/latentplay/aes_template/logs/train/multiruns/sg3_psp_5layer/0/datasets/ae.hf"
+name: 'test'
+dataset_full_path: "./datasets/"
+embedding_key: ae_latent
+proj_algorithm: tsne 
+discard: False
+max_unique_values: 10
+label_keys: 
+  - gender

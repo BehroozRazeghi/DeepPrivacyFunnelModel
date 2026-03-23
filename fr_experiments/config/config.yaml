@@ -1,0 +1,10 @@
+defaults: 
+  - experiment: defaults
+
+
+experiment_base_path: ./Experiments
+
+folder: 'information_checker'
+
+attribute_mix_key: 'att_mix'
+attribute_separator: '/'

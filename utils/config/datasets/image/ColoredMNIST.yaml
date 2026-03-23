@@ -1,0 +1,132 @@
+# ColoredMNIST:
+base_path: "data/input_data/colored_mnist"
+subdatasets:
+  dist_0_R33_G33_B33:
+    path: "dist_0_R33_G33_B33"
+    full_path: "data/input_data/colored_mnist/dist_0_R33_G33_B33"
+    transform:
+      train:
+        - to_tensor: true
+        - normalize:
+            mean: [ 0.0435, 0.0435, 0.0437 ]
+            std: [ 0.1882, 0.1881, 0.1884 ]
+      val:
+        - to_tensor: true
+        - normalize:
+            mean: [ 0.0435, 0.0435, 0.0437 ]
+            std: [ 0.1882, 0.1881, 0.1884 ]
+      test:
+        - to_tensor: true
+        - normalize:
+            mean: [ 0.0446, 0.0443, 0.0436 ]
+            std: [ 0.1908, 0.1902, 0.1885 ]
+  dist_1_R60_G30_B10:
+    path: "dist_1_R60_G30_B10"
+    full_path: "data/input_data/colored_mnist/dist_1_R60_G30_B10"
+    transform:
+      train:
+        - to_tensor: true
+        - normalize:
+            mean: [ 0.0784, 0.0394, 0.0129 ]
+            std: [ 0.2471, 0.1794, 0.1043 ]
+      val:
+        - to_tensor: true
+        - normalize:
+            mean: [ 0.0784, 0.0394, 0.0129 ]
+            std: [ 0.2471, 0.1794, 0.1043 ]
+      test:
+        - to_tensor: true
+        - normalize:
+            mean: [ 0.0802, 0.0397, 0.0126 ]
+            std: [ 0.2501, 0.1804, 0.1036 ]
+
+sensitive_attribute:
+  color:
+    name: color
+    s_dim: 3
+    classes: ["Red", "Green", "Blue"]
+
+utility_attribute:
+  digit:
+    name: digit
+    u_dim: 10
+    # classes: ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"]
+    classes: ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
+
+x_dim: 28
+output_channels: 3
+output_height: 28
+output_width: 28
+input_channels: 3
+input_height: 28
+input_width: 28
+
+
+
+
+
+
+
+
+
+
+
+#ColoredMNIST:
+#  path: "colored_mnist"
+#  dist_0_R33_G33_B33:
+#    base_path: "data/input_data"
+#    full_path: "data/input_data/colored_mnist/dist_0_R33_G33_B33"
+#    normalize:
+#      train:
+#        mean: [ 0.0435, 0.0435, 0.0437 ]
+#        std: [ 0.1882, 0.1881, 0.1884 ]
+#      test:
+#        mean: [ 0.0446, 0.0443, 0.0436 ]
+#        std: [ 0.1908, 0.1902, 0.1885 ]
+#  dist_1_R60_G30_B10:
+#    base_path: "data/input_data"
+#    path: "colored_mnist"
+#    full_path: "data/input_data/colored_mnist/dist_1_R60_G30_B10"
+#    normalize:
+#      train:
+#        mean: [ 0.0784, 0.0394, 0.0129 ]
+#        std: [ 0.2471, 0.1794, 0.1043 ]
+#      test:
+#        mean: [ 0.0802, 0.0397, 0.0126 ]
+#        std: [ 0.2501, 0.1804, 0.1036 ]
+#  transform:
+#    to_tensor:
+#      dtype: float32
+#  attributes:
+#    color:
+#      name: color
+#      s_dim: 3
+#    digit:
+#      name: digit
+#      s_dim: 10
+#
+#  x_dim: 28
+#  output_channels: 3
+#  output_height: 28
+#  output_width: 28
+#  input_channels: 3
+#  input_height: 28
+#  input_width: 28
+
+
+
+#    normalize:
+#      dist_0_R33_G33_B33:
+#        train:
+#          mean: [ 0.0435, 0.0435, 0.0437 ]
+#          std: [ 0.1882, 0.1881, 0.1884 ]
+#        test:
+#          mean: [ 0.0446, 0.0443, 0.0436 ]
+#          std: [ 0.1908, 0.1902, 0.1885 ]
+#      dist_1_R60_G30_B10:
+#        train:
+#          mean: [ 0.0784, 0.0394, 0.0129 ]
+#          std: [ 0.2471, 0.1794, 0.1043 ]
+#        test:
+#          mean: [ 0.0802, 0.0397, 0.0126 ]
+#          std: [ 0.2501, 0.1804, 0.1036 ]

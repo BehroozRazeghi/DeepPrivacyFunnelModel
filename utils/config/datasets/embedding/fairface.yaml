@@ -1,0 +1,81 @@
+dataset_path : /path/to/datasets/fairface_latest_ir_50.hf
+
+
+# === EMBEDDINGS ===
+# Possible options:
+# - arcface_r100
+# - arcface_r50
+# - adaface_ir18_webface4m
+# - adaface_ir50_webface4m
+# - adaface_ir101_webface12m
+# - arcface_r50_onnx
+# - arcface_r100_onnx
+embeddings_key : adaface_ir50_webface4m
+
+
+# === BACKBONE ===
+# Possible options:
+# - arcface_r50
+# - arcface_r100
+# - adaface_ir18
+# - adaface_ir50
+# - adaface_ir101
+backbone: adaface_ir50
+
+
+# === BACKBONE TRAINED DATASET ===
+# Options based on backbone choice:
+# For arcface_r50 or arcface_r100:
+# - MS1M-RetinaFace
+#
+# For arcface_r50_onnx orarcface_r100_onnx:
+# - MS1Mv3
+#
+# For adaface_ir18, adaface_ir50, adaface_ir101:
+# - webface4m
+# - webface12m
+backbone_trained_dataset: webface4m
+
+
+
+# always have one active sensitive attribute and one active utility attribute
+
+sensitive_attribute:
+  race:
+    name: race
+    s_dim: 6
+    classes: [ "asian", "black", "hispanic", "indian", "middleestern", "white" ]
+
+# sensitive_attribute:
+#   gender:
+#       name: gender
+#       s_dim: 2
+#       classes: [ "male", "female" ]
+
+
+# utility_attribute:
+#   race:
+#     name: race
+#     u_dim: 6
+#     classes: [ "asian", "black", "hispanic", "indian", "middleestern", "white" ]
+  # age:
+  #   name: age
+  #   u_dim: 9 
+  #   classes: [ "0-2", "3-9", "10-19", "20-29", "30-39", "40-49", "50-59", "60-69", "more than 70" ]
+
+
+utility_attribute:
+  gender:
+      name: gender
+      u_dim: 2
+      classes: [ "male", "female" ]
+  # identity:
+  #   name: identity
+  #   u_dim: 1500 # TODO: update
+  #   classes: None
+
+
+encoder:
+  input_dim: 512
+
+x_dim: 512

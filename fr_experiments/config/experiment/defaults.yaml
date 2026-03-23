@@ -1,0 +1,23 @@
+confusion_matrix: False
+
+dataset_full_path: 
+dataset_path: 
+
+atts: 
+  - gender
+  # List of target attributes
+
+# TODO: Name to be changed, In case of multiple attributes how we should handle values? 
+att_expander: default
+dim_reduction: 
+  # type: pca
+  # args: 
+  #   - 0.95
+  #   - 0.9
+  #   - 0.85
+  #   - 0.8
+
+# If the dataset_full_path is something other than `None` it will be used and the $dataset_path entry will be omitted
+column_name: 
+
+classification_model: SVC

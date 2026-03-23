@@ -1,0 +1,59 @@
+#=============================================================
+#========== Dataset Selection Configurations =================
+#=============================================================
+
+# Type of the dataset: "image" or "embedding"
+dataset_type: "embedding"  
+
+
+# Specific dataset name. Based on dataset_type, possible values are:
+# "image": "CelebA", "ColoredMNIST"
+# "embedding": "morph", "fairface"
+dataset_name: "morph" 
+
+
+
+#=============================================================
+#========== Networks Configurations ==========================
+#=============================================================
+
+# Encoder type based on dataset_type. Possible values:
+# "image": "backbone" or "scratch"
+# "embedding": "default"
+encoder_type: "default" #  "backbone" # "scratch"  #  
+
+# Task type for utility decoder. 
+# Possible values: "task_reconstruction", "task_classification"
+utility_decoder_task: "task_reconstruction"
+
+# Task type for uncertainty decoder. 
+# Possible values: "task_reconstruction", "task_classification"
+uncertainty_decoder_task: "task_reconstruction"
+
+# Decoder type for utility. Possible values: "MLP", "CNN"
+utility_decoder_type: "MLP"
+
+# Decoder type for uncertainty. 
+# Possible values: "MLP", "CNN"
+uncertainty_decoder_type: "MLP"
+
+
+#=============================================================
+#========== Training Configurations ==========================
+#=============================================================
+
+num_epochs: 50 # 10e1
+initial_epochs: 50
+num_workers: 1
+alpha_values: [100] #[0.001, 0.1, 10, 1000, 100000]
+
+
+#=============================================================
+#========== Storage Configurations ===========================
+#=============================================================
+
+checkpoint_interval: 10
+checkpoint_dir: "DVPF_output_path/checkpoints/"
+save_models_dir: "DVPF_output_path/saved_models/"
+save_results_dir: "DVPF_output_path/saved_results/"
+save_embeddings_dir: "DVPF_output_path/saved_embeddings/"

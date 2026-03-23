@@ -1,0 +1,57 @@
+#=============================================================
+#= Privacy Preserved Embedddings Configurations for FariFace
+#=============================================================
+
+# loading_method: pf_model
+# experiment_embedding_dir: /path/to/output
+# backbone: adaface_ir18
+# backbone_trained_dataset: webface4m
+
+# Batch Settings## 
+batch_size: 256
+
+# Dimensions Settings
+z_dim: 128
+noise_dim: 128
+
+
+## For AdaFace
+# Learning Rates [Enc_UtiDec_UncDec, PriorGen, LatentDisc, PriorGen_Enc, UtiOutputDisc, PriorGen_UtiDec]
+# initial_lrs : [1e-3, 1e-3, 5e-5, 1e-5, 2e-4, 1e-5]
+
+# Learning Rates [Enc_UtiDec_UncDec, PriorGen, LatentDisc, PriorGen_Enc, UtiOutputDisc, PriorGen_UtiDec, UncOutputDisc]
+initial_lrs : [1e-3, 1e-3, 5e-5, 1e-5, 2e-4, 1e-5, 2e-4]
+
+
+# Max Epochs for Learning Rate Scheduling
+# t_max_values : [10, 15, 30, 40, 50, 60]
+t_max_values : [10, 15, 30, 40, 50, 60, 50]
+
+
+# Min Learning Rate Values for Learning Rate Scheduling
+# eta_min_values : [1e-6, 1e-6, 1e-6, 1e-7, 1e-6, 1e-7]
+eta_min_values : [1e-6, 1e-6, 1e-6, 1e-7, 1e-6, 1e-7, 1e-6]
+
+
+# Weight Decay Configuration 
+# weight_decay: [1e-4, 1e-4, 5e-5, 1e-5, 2e-5, 1e-5]
+weight_decay: [1e-4, 1e-4, 5e-5, 1e-5, 2e-5, 1e-5, 2e-5]
+
+
+## For ArcFace
+
+
+
+# Betas Configuration
+betas:
+  - [0.9, 0.99]  # encoder + utility_decoder + uncertainty_decoder
+  - [0.5, 0.99]  # prior_generator
+  - [0.5, 0.99]  # latent_discriminator
+  - [0.5, 0.99]  # prior_generator + encoder
+  - [0.5, 0.99]  # utility_output_discriminator
+  - [0.5, 0.99]  # prior_generator + utility_decoder
+  - [0.5, 0.99]  # uncertainty_output_discriminator
+
+# Number of Coupling Layers
+num_coupling_layers: 4
+

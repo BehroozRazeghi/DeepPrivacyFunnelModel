@@ -1,0 +1,82 @@
+encoder:
+  image:
+    scratch:
+      input_channels: 3
+      z_dim: 128
+      conv_channels: [64, 128, 256, 512] # [32, 64, 128, 256] #  [64, 128, 256, 512, 1024]  # [16, 32, 64, 128, 256]
+      kernel_size: 4
+      stride: 2
+      activation: nn.LeakyReLU
+      enc_fc_layers_count: 2
+    backbone:
+      hidden_dim: 1024
+      z_dim: 128
+      n_layers: 2
+      activation: nn.LeakyReLU
+      dropout_rate: 0.2
+  embedding:
+    default:
+      input_dim: 512
+      hidden_dim: 5000
+      z_dim: 128
+      n_layers: 2
+      activation: nn.LeakyReLU
+      dropout_rate: 0.5
+utility_decoder:
+  task_reconstruction:
+    CNN:
+      z_dim: 128
+      output_channels: 3
+      output_height: 64
+      output_width: 64
+      decoder_depth: 4
+      initial_channels: 512  
+      dropout_rate: 0.3
+    MLP:
+      z_dim: 128
+      output_dim: 512
+      # z_dim: 512
+      # output_dim: 512
+      # hidden_dims: [128, 256, 512]
+      # dropout_rate: 0.2
+      # activation_fn: nn.ReLU
+      # output_activation: None
+  task_classification:
+    MLP:
+      z_dim: 128
+      hidden_dim: 512
+      num_classes: 2
+      n_layers: 2
+      activation: nn.LeakyReLU # nn.LeakyReLU(inplace=True)
+      dropout_rate: 0.2
+uncertainty_decoder:
+  task_reconstruction:
+    CNN:
+      z_dim: 128
+      s_dim: 5 
+      output_channels: 3
+      output_height: 64
+      output_width: 64
+      decoder_depth: 3
+      initial_channels: 256
+      dropout_rate: 0.2
+    MLP:
+      z_dim: 128
+      s_dim: 6
+      output_dim: 512
+      # num_classes: 6
+      # z_dim: 256
+      # s_dim: 5
+      # output_dim: 512 
+      # hidden_dims: [128, 256, 512]
+      # dropout_rate: 0.2
+      # activation_fn: nn.ReLU
+      # output_activation: None
+  task_classification:
+    MLP: 
+      z_dim: 128
+      hidden_dim: 500
+      num_classes: 6
+      n_layers: 2
+      activation: nn.LeakyReLU
+      dropout_rate: 0.5

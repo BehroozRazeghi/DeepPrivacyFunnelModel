@@ -1,0 +1,24 @@
+defaults:
+  - defaults.yaml 
+
+
+confusion_matrix: true
+atts: 
+  - race
+
+  # List of target attributes
+
+# TODO: Name to be changed, In case of multiple attributes how we should handle values?  
+att_expander: default
+dim_reduction: 
+  test: 
+  # type: pca
+  # args: 
+  #   - 0.9
+
+# If the dataset_full_path is something other than `None` it will be used and the $dataset_path entry will be omitted
+dataset_full_path: exps/proj/datasets/morph_embeddings.hf
+output_beside_dataset: True # If the set to true the output will be stored in the directory of the $dataset_full_path
+column_name: adaface_ir18_webface4m
+
+classification_model: SVC

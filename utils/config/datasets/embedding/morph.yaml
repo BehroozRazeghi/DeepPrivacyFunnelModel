@@ -1,0 +1,77 @@
+dataset_path : /path/to/morph_latest.hf
+
+
+
+# === EMBEDDINGS ===
+# Possible options:
+# - arcface_r100
+# - arcface_r50
+# - adaface_ir18_webface4m
+# - adaface_ir50_webface4m
+# - adaface_ir101_webface12m
+# - arcface_r50_onnx
+# - arcface_r100_onnx
+embeddings_key : adaface_ir50_webface4m
+
+
+
+# === BACKBONE ===
+# Possible options:
+# - arcface_r50
+# - arcface_r100
+# - adaface_ir18
+# - adaface_ir50
+# - adaface_ir101
+backbone: adaface_ir50
+
+
+# === BACKBONE TRAINED DATASET ===
+# Options based on backbone choice:
+# For arcface_r50 or arcface_r100:
+# - MS1M-RetinaFace
+#
+# For arcface_r50_onnx orarcface_r100_onnx:
+# - MS1Mv3
+#
+# For adaface_ir18, adaface_ir50, adaface_ir101:
+# - webface4m
+# - webface12m
+backbone_trained_dataset: webface4m
+
+
+# always have one active sensitive attribute and one active utility attribute
+
+sensitive_attribute:
+  race:
+    name: race
+    s_dim: 5
+    classes: [ "asian", "black", "hispanic", "unkown", "white" ] # note: intentional typo in "unknown"
+
+# sensitive_attribute:
+#   gender:
+#     name: gender
+#     s_dim: 2
+#     classes: [ "male", "female" ]
+
+
+
+utility_attribute:
+  gender:
+    name: gender
+    u_dim: 2
+    classes: [ "male", "female" ]
+  # identity:
+  #   name: Identity
+  #   u_dim: 1500 # TODO: update
+  #   classes: None
+
+# utility_attribute:
+#   race:
+#     name: race
+#     u_dim: 5
+#     classes: [ "asian", "black", "hispanic", "unkown", "white" ]
+
+encoder:
+  input_dim: 512
+
+x_dim: 512

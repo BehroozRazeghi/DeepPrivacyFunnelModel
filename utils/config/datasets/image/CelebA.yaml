@@ -1,0 +1,45 @@
+# CelebA:
+# base_path: "/home/behrooz/datasets/CelebA"
+base_path: "/path/to/resource/database/CelebFaces"
+path: "img_align_celeba"
+# full_path: "/home/behrooz/datasets/CelebA/img_align_celeba"
+full_path: "/path/to/resource/database/CelebFaces/img_align_celeba"
+transform:
+  train:
+    - resize: 64
+    - to_tensor: true
+    - normalize:
+        mean: [ 0.5063, 0.4258, 0.3832 ]
+        std: [ 0.2660, 0.2452, 0.2414 ]
+  val:
+    - resize: 64
+    - to_tensor: true
+    - normalize:
+        mean: [ 0.5063, 0.4258, 0.3832 ]
+        std: [ 0.2660, 0.2452, 0.2414 ]
+  test:
+    - resize: 64
+    - to_tensor: true
+    - normalize:
+        mean: [ 0.5063, 0.4258, 0.3832 ]
+        std: [ 0.2660, 0.2452, 0.2414 ]
+sensitive_attribute:
+  Male:
+    name: Male
+    s_dim: 2
+    classes: [ "Male", "Female" ]
+utility_attribute:
+  Smiling:
+    name: Smiling
+    u_dim: 2
+    classes: [ "Smiling", "Not-Smiling" ]
+
+x_dim: 64
+output_channels: 3
+#  output_height: 218
+#  output_width: 178
+output_height: 64
+output_width: 64
+input_channels: 3
+input_height: 64
+input_width: 64

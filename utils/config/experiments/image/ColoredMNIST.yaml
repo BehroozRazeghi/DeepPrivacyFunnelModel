@@ -1,0 +1,47 @@
+dataset_name: "ColoredMNIST"
+#subdataset_name: "dist_1_R60_G30_B10"
+subdataset_name: "dist_0_R33_G33_B33"
+
+
+# Batch Settings
+batch_size: 64
+
+# Dimensions Settings
+z_dim: 32
+noise_dim: 32
+
+# Learning Rates [Enc_UtiDec_UncDec, PriorGen, LatentDisc, PriorGen_Enc, UtiOutputDisc, PriorGen_UtiDec]
+# initial_lrs : [1e-3, 5e-5, 1e-5, 2e-4, 1e-5, 1e-5]
+
+# Learning Rates [Enc_UtiDec_UncDec, PriorGen, LatentDisc, PriorGen_Enc, UtiOutputDisc, PriorGen_UtiDec, UncOutputDisc]
+initial_lrs : [1e-3, 5e-5, 1e-5, 2e-4, 1e-5, 1e-5, 2e-4]
+
+# Max Epochs for Learning Rate Scheduling
+t_max_values : [10, 15, 30, 40, 50, 60, 50]
+
+# Min Learning Rate Values for Learning Rate Scheduling
+# eta_min_values : [1e-6, 1e-6, 1e-6, 1e-7, 1e-6, 1e-7]
+eta_min_values : [1e-5, 1e-6, 1e-7, 1e-6, 1e-7, 1e-6, 1e-7]
+
+# Weight Decay Configuration 
+# weight_decay: [3e-4, 1e-4, 5e-5, 1e-5, 2e-5, 1e-5]
+weight_decay: [3e-3, 1e-4, 5e-5, 1e-5, 2e-5, 1e-5, 2e-5]
+# weight_decay: 3e-6 # ColoredMNIST
+
+
+# Betas Configuration
+betas:
+  - [0.9, 0.99]  # encoder + utility_decoder + uncertainty_decoder
+  - [0.5, 0.99]  # prior_generator
+  - [0.5, 0.99]  # latent_discriminator
+  - [0.5, 0.99]  # prior_generator + encoder
+  - [0.5, 0.99]  # utility_output_discriminator
+  - [0.5, 0.99]  # prior_generator + utility_decoder
+  - [0.5, 0.99]  # uncertainty_output_discriminator
+
+
+# Number of Coupling Layers
+num_coupling_layers: 4
+
+
+num_workers: 1

@@ -1,0 +1,3698 @@
+Loading method: pf_model
+Alpha: 0.0001
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1M-RetinaFace
+Estimated entropy (train set): 0.9371374056743235
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7068160176277161
+Estimated mutual information (test set): 0.8532012701034546
+
+Loading method: pf_model
+Alpha: 0.01
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1M-RetinaFace
+Estimated entropy (train set): 0.9371374056743235
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.8227875232696533
+Estimated mutual information (test set): 0.9068911671638489
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1M-RetinaFace
+Estimated entropy (train set): 0.9371374056743235
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.869803786277771
+Estimated mutual information (test set): 0.9131960868835449
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1M-RetinaFace
+Estimated entropy (train set): 0.9371374056743235
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.8690733909606934
+Estimated mutual information (test set): 0.9204399585723877
+
+Loading method: pf_model
+Alpha: 100
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1M-RetinaFace
+Estimated entropy (train set): 0.9371374056743235
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5781009197235107
+Estimated mutual information (test set): 0.7563757300376892
+
+Loading method: pf_model
+Alpha: 100
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1M-RetinaFace
+Estimated entropy (train set): 0.9371374056743235
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.6938530802726746
+Estimated mutual information (test set): 0.8453344702720642
+
+Loading method: pf_model
+Alpha: 100
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1M-RetinaFace
+Estimated entropy (train set): 0.9371374056743235
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.6956424117088318
+Estimated mutual information (test set): 0.8347630500793457
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9371374056743235
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.8798470497131348
+Estimated mutual information (test set): 0.9142481088638306
+
+Loading method: pf_model
+Alpha: 100
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7059503197669983
+Estimated mutual information (test set): 0.8234065771102905
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.502842366695404
+Estimated mutual information (test set): 0.788755476474762
+
+Loading method: pf_model
+Alpha: 0.01
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5441988706588745
+Estimated mutual information (test set): 0.7885131239891052
+
+Loading method: pf_model
+Alpha: 0.0001
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.47002333402633667
+Estimated mutual information (test set): 0.7600929737091064
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.689546525478363
+Estimated mutual information (test set): 0.8547185659408569
+
+Loading method: pf_model
+Alpha: 100
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7364553213119507
+Estimated mutual information (test set): 0.8550069332122803
+
+Loading method: pf_model
+Alpha: 1000
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.709603488445282
+Estimated mutual information (test set): 0.8494341969490051
+
+Loading method: pf_model
+Alpha: 1000
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5852599143981934
+Estimated mutual information (test set): 0.7394285798072815
+
+Loading method: pf_model
+Alpha: 10000
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5525180697441101
+Estimated mutual information (test set): 0.7443444132804871
+
+Loading method: pf_model
+Alpha: 0.01
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.49432572722435
+Estimated mutual information (test set): 0.7570400834083557
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.6624062061309814
+Estimated mutual information (test set): 0.8411590456962585
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5766621828079224
+Estimated mutual information (test set): 0.8461371064186096
+
+Loading method: pf_model
+Alpha: 0.001
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5098603963851929
+Estimated mutual information (test set): 0.7763511538505554
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.6319723725318909
+Estimated mutual information (test set): 0.8392939567565918
+
+Loading method: pf_model
+Alpha: 100
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.6951161026954651
+Estimated mutual information (test set): 0.8291301131248474
+
+Loading method: pf_model
+Alpha: 0.01
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5711718201637268
+Estimated mutual information (test set): 0.8095357418060303
+
+Loading method: pf_model
+Alpha: 10000
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.731056809425354
+Estimated mutual information (test set): 0.8523311614990234
+
+Loading method: pf_model
+Alpha: 10000
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7983676791191101
+Estimated mutual information (test set): 0.8943434357643127
+
+Loading method: pf_model
+Alpha: 10000
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): -4.9964353820541874e-05
+Estimated mutual information (test set): -2.1252844817354344e-06
+
+Loading method: pf_model
+Alpha: 10000
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5603528618812561
+Estimated mutual information (test set): 0.7736058235168457
+
+Loading method: pf_model
+Alpha: 10000
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.4810140132904053
+Estimated mutual information (test set): 0.7389066219329834
+
+Loading method: pf_model
+Alpha: 0.01
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5074677467346191
+Estimated mutual information (test set): 0.7834500670433044
+
+Loading method: pf_model
+Alpha: 0.01
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5072963833808899
+Estimated mutual information (test set): 0.7781915068626404
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.6157869100570679
+Estimated mutual information (test set): 0.8289405703544617
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.705873966217041
+Estimated mutual information (test set): 0.8480467200279236
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5706925392150879
+Estimated mutual information (test set): 0.7826530337333679
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5384702086448669
+Estimated mutual information (test set): 0.777457058429718
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.596163809299469
+Estimated mutual information (test set): 0.8131904006004333
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.6287628412246704
+Estimated mutual information (test set): 0.8199067115783691
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5507159233093262
+Estimated mutual information (test set): 0.7019906640052795
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.46471336483955383
+Estimated mutual information (test set): 0.5925446152687073
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.3885669708251953
+Estimated mutual information (test set): 0.5299028158187866
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.7097960114479065
+Estimated mutual information (test set): 1.7985914945602417
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.8668554425239563
+Estimated mutual information (test set): 2.001004695892334
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.5953996777534485
+Estimated mutual information (test set): 1.9357233047485352
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.638818085193634
+Estimated mutual information (test set): 0.9405738711357117
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.3670857548713684
+Estimated mutual information (test set): 0.8958404064178467
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1M-RetinaFace
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.6365870237350464
+Estimated mutual information (test set): 0.9410621523857117
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1M-RetinaFace
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.3880893290042877
+Estimated mutual information (test set): 0.8989585041999817
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1M-RetinaFace
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.949714183807373
+Estimated mutual information (test set): 2.0897367000579834
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1M-RetinaFace
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.6589183211326599
+Estimated mutual information (test set): 1.8580729961395264
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1M-RetinaFace
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.48560360074043274
+Estimated mutual information (test set): 0.6039068698883057
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1M-RetinaFace
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.33578720688819885
+Estimated mutual information (test set): 0.5191813111305237
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1M-RetinaFace
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.6357414126396179
+Estimated mutual information (test set): 0.8429585099220276
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1M-RetinaFace
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.521317720413208
+Estimated mutual information (test set): 0.7175278663635254
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.483714759349823
+Estimated mutual information (test set): 0.7174952030181885
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.6531060934066772
+Estimated mutual information (test set): 0.8563532829284668
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5549776554107666
+Estimated mutual information (test set): 0.7684977054595947
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.6530317664146423
+Estimated mutual information (test set): 0.8307563662528992
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5587382316589355
+Estimated mutual information (test set): 0.7647822499275208
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.4106830358505249
+Estimated mutual information (test set): 0.5616808533668518
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5104681849479675
+Estimated mutual information (test set): 0.605521559715271
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.41677460074424744
+Estimated mutual information (test set): 0.547931432723999
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.47012007236480713
+Estimated mutual information (test set): 0.608626663684845
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.7696340680122375
+Estimated mutual information (test set): 0.952372133731842
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.5246762633323669
+Estimated mutual information (test set): 0.9213719964027405
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.7518612146377563
+Estimated mutual information (test set): 0.9443759322166443
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.5865871906280518
+Estimated mutual information (test set): 0.9228847622871399
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.3775808811187744
+Estimated mutual information (test set): 2.1086814403533936
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.8581106662750244
+Estimated mutual information (test set): 2.097679853439331
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.3181015253067017
+Estimated mutual information (test set): 2.1762125492095947
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.8305813670158386
+Estimated mutual information (test set): 2.123171329498291
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.3707742691040039
+Estimated mutual information (test set): 0.5992600321769714
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.28554922342300415
+Estimated mutual information (test set): 0.5236172080039978
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.3917357921600342
+Estimated mutual information (test set): 0.5935165882110596
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.28699883818626404
+Estimated mutual information (test set): 0.5379883050918579
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5807464122772217
+Estimated mutual information (test set): 0.8264560103416443
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.44707316160202026
+Estimated mutual information (test set): 0.7193083763122559
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5747482776641846
+Estimated mutual information (test set): 0.8360443115234375
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.3962251543998718
+Estimated mutual information (test set): 0.7033261060714722
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.45904600620269775
+Estimated mutual information (test set): 0.9138473272323608
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.21890251338481903
+Estimated mutual information (test set): 0.8330252170562744
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.41540154814720154
+Estimated mutual information (test set): 0.9313433766365051
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.2450745403766632
+Estimated mutual information (test set): 0.836346447467804
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.5908147692680359
+Estimated mutual information (test set): 1.8918349742889404
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.38904133439064026
+Estimated mutual information (test set): 1.731390118598938
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.6318202018737793
+Estimated mutual information (test set): 1.924704909324646
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.41737374663352966
+Estimated mutual information (test set): 1.7483575344085693
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5845228433609009
+Estimated mutual information (test set): 0.6148306131362915
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5767171382904053
+Estimated mutual information (test set): 0.6130964756011963
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.8423004746437073
+Estimated mutual information (test set): 0.9060255289077759
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.8240155577659607
+Estimated mutual information (test set): 0.8998960852622986
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.7260353565216064
+Estimated mutual information (test set): 0.9594451189041138
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.7698965668678284
+Estimated mutual information (test set): 0.9617934226989746
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.503804326057434
+Estimated mutual information (test set): 2.2860097885131836
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.4536988735198975
+Estimated mutual information (test set): 2.261261224746704
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.4536988735198975
+Estimated mutual information (test set): 2.261261224746704
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.4077130854129791
+Estimated mutual information (test set): 0.5868124961853027
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.4803512692451477
+Estimated mutual information (test set): 0.9344749450683594
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.472459077835083
+Estimated mutual information (test set): 0.940612256526947
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.7817491888999939
+Estimated mutual information (test set): 2.0335593223571777
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.4012308120727539
+Estimated mutual information (test set): 0.5990650653839111
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.6574687957763672
+Estimated mutual information (test set): 0.8516573309898376
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.5128114223480225
+Estimated mutual information (test set): 0.935158371925354
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.024342656135559
+Estimated mutual information (test set): 2.022879123687744
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.2948336601257324
+Estimated mutual information (test set): 0.5231022834777832
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.396071195602417
+Estimated mutual information (test set): 0.713144838809967
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.22126612067222595
+Estimated mutual information (test set): 0.5178053379058838
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.4494359493255615
+Estimated mutual information (test set): 0.7239388823509216
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.22175940871238708
+Estimated mutual information (test set): 0.8268184661865234
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.32950183749198914
+Estimated mutual information (test set): 1.6634652614593506
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.5570709109306335
+Estimated mutual information (test set): 1.8015573024749756
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.28284621238708496
+Estimated mutual information (test set): 0.8535183072090149
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.3876473605632782
+Estimated mutual information (test set): 0.5809534788131714
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.2051001787185669
+Estimated mutual information (test set): 0.5201352834701538
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.3757885694503784
+Estimated mutual information (test set): 0.689781904220581
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.6322936415672302
+Estimated mutual information (test set): 0.8137361407279968
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.4200761020183563
+Estimated mutual information (test set): 0.907620370388031
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.1980609893798828
+Estimated mutual information (test set): 0.8304998874664307
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.6652848720550537
+Estimated mutual information (test set): 2.039944648742676
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.29105645418167114
+Estimated mutual information (test set): 1.6525050401687622
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.4203018844127655
+Estimated mutual information (test set): 0.5897555351257324
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.613395094871521
+Estimated mutual information (test set): 0.8325486183166504
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.27836883068084717
+Estimated mutual information (test set): 0.5431174635887146
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.4219275414943695
+Estimated mutual information (test set): 0.7264437079429626
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.5128114223480225
+Estimated mutual information (test set): 0.935158371925354
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.5128114223480225
+Estimated mutual information (test set): 0.935158371925354
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.8573794364929199
+Estimated mutual information (test set): 1.9119882583618164
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.8573794364929199
+Estimated mutual information (test set): 1.9119882583618164
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.5510044693946838
+Estimated mutual information (test set): 1.7993065118789673
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.28445619344711304
+Estimated mutual information (test set): 0.8586692214012146
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5635808706283569
+Estimated mutual information (test set): 0.8219898343086243
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.3920344114303589
+Estimated mutual information (test set): 0.5865004062652588
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.7162534594535828
+Estimated mutual information (test set): 1.9963395595550537
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.43705031275749207
+Estimated mutual information (test set): 0.9109543561935425
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.35889798402786255
+Estimated mutual information (test set): 0.6023434996604919
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.42589715123176575
+Estimated mutual information (test set): 0.871086597442627
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.47694435715675354
+Estimated mutual information (test set): 0.8138321042060852
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.37320971488952637
+Estimated mutual information (test set): 1.847117304801941
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.4203018844127655
+Estimated mutual information (test set): 0.5897555351257324
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.5178434252738953
+Estimated mutual information (test set): 0.9245941638946533
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.35889798402786255
+Estimated mutual information (test set): 0.6023434996604919
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.46076226234436035
+Estimated mutual information (test set): 0.5972444415092468
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.9611620903015137
+Estimated mutual information (test set): 1.9815324544906616
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5732930302619934
+Estimated mutual information (test set): 0.8292780518531799
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.6747400164604187
+Estimated mutual information (test set): 0.9243017435073853
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.4864570200443268
+Estimated mutual information (test set): 0.6051359176635742
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.6588032245635986
+Estimated mutual information (test set): 0.8562948703765869
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.7125007510185242
+Estimated mutual information (test set): 0.9223032593727112
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.2223694324493408
+Estimated mutual information (test set): 2.1447248458862305
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.4847848415374756
+Estimated mutual information (test set): 0.5869104266166687
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.6569328904151917
+Estimated mutual information (test set): 0.8291950225830078
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.6508472561836243
+Estimated mutual information (test set): 0.927143394947052
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.1290135383605957
+Estimated mutual information (test set): 2.1024224758148193
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.48847606778144836
+Estimated mutual information (test set): 0.6029433012008667
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.6663038730621338
+Estimated mutual information (test set): 0.8482154607772827
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.6800624132156372
+Estimated mutual information (test set): 0.9256591200828552
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.0956752300262451
+Estimated mutual information (test set): 2.020603895187378
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.49280333518981934
+Estimated mutual information (test set): 0.6026877760887146
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7074732184410095
+Estimated mutual information (test set): 0.8390421867370605
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.6525110006332397
+Estimated mutual information (test set): 0.9333817958831787
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.8738722205162048
+Estimated mutual information (test set): 1.9646497964859009
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.4443044364452362
+Estimated mutual information (test set): 0.5884194374084473
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7055462598800659
+Estimated mutual information (test set): 0.8338745832443237
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.6537805795669556
+Estimated mutual information (test set): 0.9365929365158081
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.9505699872970581
+Estimated mutual information (test set): 2.0958433151245117
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.523118793964386
+Estimated mutual information (test set): 0.594374418258667
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7077314257621765
+Estimated mutual information (test set): 0.8097715973854065
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.6880643963813782
+Estimated mutual information (test set): 0.9286082983016968
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.4890722632408142
+Estimated mutual information (test set): 0.5971925258636475
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.0337412357330322
+Estimated mutual information (test set): 2.1059463024139404
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7084759473800659
+Estimated mutual information (test set): 0.8479443192481995
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.7580851912498474
+Estimated mutual information (test set): 0.9411991834640503
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.0541424751281738
+Estimated mutual information (test set): 2.080552101135254
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.35934165120124817
+Estimated mutual information (test set): 0.6030898094177246
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5000041723251343
+Estimated mutual information (test set): 0.8047763705253601
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.4186822772026062
+Estimated mutual information (test set): 0.892396867275238
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.4092501699924469
+Estimated mutual information (test set): 1.6807857751846313
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.3730822801589966
+Estimated mutual information (test set): 0.6077620983123779
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.45600616931915283
+Estimated mutual information (test set): 0.9214087128639221
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.6211839914321899
+Estimated mutual information (test set): 0.8727645874023438
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 0.7051959037780762
+Estimated mutual information (test set): 1.936535358428955
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.6476789712905884
+Estimated mutual information (test set): 0.8368854522705078
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.48457637429237366
+Estimated mutual information (test set): 0.6024574041366577
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.3060173988342285
+Estimated mutual information (test set): 2.135387659072876
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.7360145449638367
+Estimated mutual information (test set): 0.9496878981590271
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.0890659093856812
+Estimated mutual information (test set): 2.049086093902588
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.4722777307033539
+Estimated mutual information (test set): 0.6100231409072876
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.6793084740638733
+Estimated mutual information (test set): 0.9083292484283447
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: LB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.5700986981391907
+Estimated mutual information (test set): 0.8219066858291626
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.7399492263793945
+Estimated mutual information (test set): 2.3371429443359375
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.6878819465637207
+Estimated mutual information (test set): 2.3342111110687256
+
+Loading method: pf_model
+Alpha: 20
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.7964301109313965
+Estimated mutual information (test set): 2.3697681427001953
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.7738288640975952
+Estimated mutual information (test set): 2.3589155673980713
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.7432070970535278
+Estimated mutual information (test set): 2.355067253112793
+
+Loading method: pf_model
+Alpha: 0.55
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.8463389873504639
+Estimated mutual information (test set): 2.3679239749908447
+
+Loading method: pf_model
+Alpha: 0.98
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.8011224269866943
+Estimated mutual information (test set): 2.357398271560669
+
+Loading method: pf_model
+Alpha: 0.9
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.8335139751434326
+Estimated mutual information (test set): 2.37043833732605
+
+Loading method: pf_model
+Alpha: 0.12
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.8070911169052124
+Estimated mutual information (test set): 2.343518018722534
+
+Loading method: pf_model
+Alpha: 0.45
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.8445541858673096
+Estimated mutual information (test set): 2.368358612060547
+
+Loading method: pf_model
+Alpha: 1.5
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.8110851049423218
+Estimated mutual information (test set): 2.3667802810668945
+
+Loading method: pf_model
+Alpha: 1.5
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.8110851049423218
+Estimated mutual information (test set): 2.3667802810668945
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.7078595161437988
+Estimated mutual information (test set): 2.3354783058166504
+
+Loading method: pf_model
+Alpha: 11
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.6929028034210205
+Estimated mutual information (test set): 2.3451013565063477
+
+Loading method: pf_model
+Alpha: 100
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.6892987489700317
+Estimated mutual information (test set): 2.3375113010406494
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.810105562210083
+Estimated mutual information (test set): 2.3565335273742676
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.699825644493103
+Estimated mutual information (test set): 2.34062123298645
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.719314694404602
+Estimated mutual information (test set): 2.3337345123291016
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.79424250125885
+Estimated mutual information (test set): 2.3573293685913086
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.8503815531730652
+Estimated mutual information (test set): 0.9698323011398315
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.8680780529975891
+Estimated mutual information (test set): 0.9767923951148987
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.8592314720153809
+Estimated mutual information (test set): 0.9693336486816406
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.8199982643127441
+Estimated mutual information (test set): 0.9683530926704407
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.8095018267631531
+Estimated mutual information (test set): 0.954680860042572
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.869202196598053
+Estimated mutual information (test set): 0.9711266160011292
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.863588273525238
+Estimated mutual information (test set): 0.9683954119682312
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.8276709914207458
+Estimated mutual information (test set): 0.9627681970596313
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.796708106994629
+Estimated mutual information (test set): 2.3555514812469482
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.7453415393829346
+Estimated mutual information (test set): 2.3607563972473145
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.5479376316070557
+Estimated mutual information (test set): 2.2223474979400635
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.7086247205734253
+Estimated mutual information (test set): 2.3354544639587402
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7889171838760376
+Estimated mutual information (test set): 0.8790507316589355
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.8037745952606201
+Estimated mutual information (test set): 0.881744384765625
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7915893793106079
+Estimated mutual information (test set): 0.8730695247650146
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7379158139228821
+Estimated mutual information (test set): 0.8421916365623474
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5593987107276917
+Estimated mutual information (test set): 0.610327959060669
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5708267092704773
+Estimated mutual information (test set): 0.6085651516914368
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5293384194374084
+Estimated mutual information (test set): 0.5987709760665894
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7652693390846252
+Estimated mutual information (test set): 0.8773669600486755
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7964254021644592
+Estimated mutual information (test set): 0.8817690014839172
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7945678234100342
+Estimated mutual information (test set): 0.8698728084564209
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7515713572502136
+Estimated mutual information (test set): 0.858802080154419
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5649988651275635
+Estimated mutual information (test set): 0.608267068862915
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5520087480545044
+Estimated mutual information (test set): 0.6130775213241577
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5724223852157593
+Estimated mutual information (test set): 0.6135163307189941
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5628370046615601
+Estimated mutual information (test set): 0.6046579480171204
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 512
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5248721241950989
+Estimated mutual information (test set): 0.5904167294502258
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5391504764556885
+Estimated mutual information (test set): 0.6137786507606506
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5754227638244629
+Estimated mutual information (test set): 0.6131717562675476
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5803593397140503
+Estimated mutual information (test set): 0.6113224625587463
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5497458577156067
+Estimated mutual information (test set): 0.5987269282341003
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7925764322280884
+Estimated mutual information (test set): 0.8819519877433777
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.8122236728668213
+Estimated mutual information (test set): 0.8919780850410461
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.8125253915786743
+Estimated mutual information (test set): 0.8895874619483948
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7760629057884216
+Estimated mutual information (test set): 0.8678078651428223
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5851205587387085
+Estimated mutual information (test set): 0.6157627701759338
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5860273838043213
+Estimated mutual information (test set): 0.6152015924453735
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5690626502037048
+Estimated mutual information (test set): 0.6108947992324829
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5398608446121216
+Estimated mutual information (test set): 0.597747802734375
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.773756742477417
+Estimated mutual information (test set): 0.8887671828269958
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.8121393322944641
+Estimated mutual information (test set): 0.8843846321105957
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.8160463571548462
+Estimated mutual information (test set): 0.8858734965324402
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7658209800720215
+Estimated mutual information (test set): 0.8630134463310242
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5392343997955322
+Estimated mutual information (test set): 0.6159037947654724
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5746958255767822
+Estimated mutual information (test set): 0.6134416460990906
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5811293125152588
+Estimated mutual information (test set): 0.6085555553436279
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5500479340553284
+Estimated mutual information (test set): 0.5982032418251038
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.791950523853302
+Estimated mutual information (test set): 0.8804493546485901
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.8072699904441833
+Estimated mutual information (test set): 0.8913583159446716
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.8091760277748108
+Estimated mutual information (test set): 0.8950664401054382
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7764405608177185
+Estimated mutual information (test set): 0.8759605288505554
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.8457533121109009
+Estimated mutual information (test set): 0.9667187333106995
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.8631956577301025
+Estimated mutual information (test set): 0.9674569964408875
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.779632031917572
+Estimated mutual information (test set): 0.9584629535675049
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.8538082242012024
+Estimated mutual information (test set): 0.971153199672699
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.7017384767532349
+Estimated mutual information (test set): 2.317099094390869
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.5281604528427124
+Estimated mutual information (test set): 2.2753303050994873
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.6786062717437744
+Estimated mutual information (test set): 2.333479642868042
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.571694016456604
+Estimated mutual information (test set): 2.3233699798583984
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.8444259166717529
+Estimated mutual information (test set): 0.9707778692245483
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.8656736016273499
+Estimated mutual information (test set): 0.9757131338119507
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.8305889368057251
+Estimated mutual information (test set): 0.963880717754364
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.7717328667640686
+Estimated mutual information (test set): 0.9552664160728455
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.6119799613952637
+Estimated mutual information (test set): 2.2990903854370117
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.6993180513381958
+Estimated mutual information (test set): 2.3294687271118164
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.6531288623809814
+Estimated mutual information (test set): 2.3300235271453857
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 256
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.5039777755737305
+Estimated mutual information (test set): 2.297478199005127
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5413814783096313
+Estimated mutual information (test set): 0.6181727051734924
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5722576379776001
+Estimated mutual information (test set): 0.6174873113632202
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5359088778495789
+Estimated mutual information (test set): 0.6083117723464966
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5728147029876709
+Estimated mutual information (test set): 0.6169072985649109
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.8008625507354736
+Estimated mutual information (test set): 0.8903225660324097
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.8283342123031616
+Estimated mutual information (test set): 0.9091464281082153
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.8258109092712402
+Estimated mutual information (test set): 0.8949056267738342
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7935624718666077
+Estimated mutual information (test set): 0.8897833228111267
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5563168525695801
+Estimated mutual information (test set): 0.6182594299316406
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5758510828018188
+Estimated mutual information (test set): 0.6153215765953064
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5315722227096558
+Estimated mutual information (test set): 0.6065077781677246
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.6185221775686904
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5725609660148621
+Estimated mutual information (test set): 0.6140465140342712
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.8108804225921631
+Estimated mutual information (test set): 0.9037879705429077
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.8271563053131104
+Estimated mutual information (test set): 0.9038293957710266
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.7896605134010315
+Estimated mutual information (test set): 0.891707181930542
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.9337167946978915
+Estimated entropy (test set): 0.9418047799937808
+Estimated mutual information (train set): 0.8208070397377014
+Estimated mutual information (test set): 0.9006402492523193
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.7002680897712708
+Estimated mutual information (test set): 0.9557214379310608
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.7494656443595886
+Estimated mutual information (test set): 0.9630244374275208
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.7195974588394165
+Estimated mutual information (test set): 0.9557691812515259
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.7195974588394165
+Estimated mutual information (test set): 0.9557691812515259
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.4041473865509033
+Estimated mutual information (test set): 2.2470364570617676
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.368760347366333
+Estimated mutual information (test set): 2.2349040508270264
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.7244217395782471
+Estimated mutual information (test set): 0.9511574506759644
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.7387120723724365
+Estimated mutual information (test set): 0.9534631371498108
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.6767626404762268
+Estimated mutual information (test set): 0.955763041973114
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641174
+Estimated mutual information (train set): 0.7299836874008179
+Estimated mutual information (test set): 0.9628772735595703
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.1360828876495361
+Estimated mutual information (test set): 2.215531826019287
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.3813899755477905
+Estimated mutual information (test set): 2.246185064315796
+
+Loading method: pf_model
+Alpha: 0.5
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.5035630464553833
+Estimated mutual information (test set): 2.2899153232574463
+
+Loading method: pf_model
+Alpha: 0.1
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.375633716583252
+Estimated mutual information (test set): 2.249633312225342
+
+Loading method: pf_model
+Alpha: 10
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.3594509363174438
+Estimated mutual information (test set): 2.2273952960968018
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+Backbone: adaface_ir50
+Backbone trained dataset: webface4m
+Estimated entropy (train set): 2.5175426227827
+Estimated entropy (test set): 2.5158737724689155
+Estimated mutual information (train set): 1.4792091846466064
+Estimated mutual information (test set): 2.2782208919525146
+
+
+
+Loading method: pf_model
+Alpha: 1
+DimZ: 128
+PF Model: UB
+Experiment embedding directory: /idiap/temp/brazeghi/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+Backbone: arcface_r50
+Backbone trained dataset: MS1Mv3
+Estimated entropy (train set): 0.999593774004412
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.7431853413581848
+Estimated mutual information (test set): 0.9599718451499939
+

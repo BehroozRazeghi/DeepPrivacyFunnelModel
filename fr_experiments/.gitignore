@@ -1,0 +1,11 @@
+**/__pycache__*
+**/ijb*
+third_party
+**/Experiments*
+**/datasets*
+#**/AdaFace*
+**/arcface_torch*
+**/outputs*
+#**/arcface_eval*
+**/multirun*
+**/pretrained_models*

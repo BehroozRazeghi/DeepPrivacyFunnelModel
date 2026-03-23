@@ -1,0 +1,8 @@
+
+name: "fairface"
+dataset_full_path: "/proj/datasets/fairface_latest.hf"
+embedding_key: adaface_ir50_webface4m
+proj_algorithm: tsne
+discard: 
+label_keys: 
+  - gender

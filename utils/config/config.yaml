@@ -1,0 +1,17 @@
+# Global settings
+
+# global:
+#   base_data_path: "/path/to/data/storage"
+#   log_level: "INFO"
+#   log_location: "/path/to/logs"
+
+# Default configurations
+defaults:
+  models: "models/default.yaml"
+  experiments: "experiments/default.yaml"
+
+# TODO: udpate the paths
+# Documentation 
+documentation:
+  readme: "./README.md"
+  configuration_guide: "../utils/config/CONFIG_GUIDE.md"

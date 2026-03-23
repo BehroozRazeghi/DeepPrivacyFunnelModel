@@ -1,0 +1,86 @@
+#=============================================================
+#====   Mutual Information Neural Estimation Configurations
+#=============================================================
+
+# mine_results_file: ./results/mine_results.txt
+mine_results_file: ./results/mine_results_PF.txt
+
+
+# pf_model ,  dataset
+loading_method: pf_model
+
+
+
+#=============================================================
+#==========    If loading_method: dataset    =================
+#=============================================================
+
+#  dataset_path: /path/to/datasets/morph_embeddings_latest.hf
+# dataset_path: /path/to/datasets/fairface_embeddings_latest.hf
+# dataset_path: /path/to/datasets/fairface_latest_ir_101.hf
+# dataset_path: /path/to/datasets/fairface_latest.hf
+
+# dataset_path: /path/to/datasets/morph_latest.hf
+
+# embeddings_key: arcface_r100 # adaface_ir101_webface12m # adaface_ir50_webface4m  # adaface_ir50_webface4m #  # adaface_ir50_webface4m # adaface_ir18_webface4m
+# attribute_key: race
+#   #- gender 
+#   #- race
+
+# ignore_labels:
+#   - unkown
+
+
+
+
+
+
+#=============================================================
+#==========   If loading_method: pf_model    =================
+#=============================================================
+
+# experiment_embedding_dir: /path/to/projects_outputs/DVPF/saved_embeddings/morph_S_gender/
+
+# experiment_embedding_dir: /path/to/projects_outputs/DVPF/saved_embeddings/morph_S_race/
+
+
+experiment_embedding_dir: /path/to/projects_outputs/DVPF/saved_embeddings/fairface_S_gender/
+
+# experiment_embedding_dir: /path/to/projects_outputs/DVPF/saved_embeddings/fairface_S_race/
+
+
+
+# === BACKBONE ===
+# Possible options:
+# - arcface_r50
+# - arcface_r100
+# - adaface_ir18
+# - adaface_ir50
+# - adaface_ir101
+backbone: arcface_r50
+
+
+# === BACKBONE TRAINED DATASET ===
+# Options based on backbone choice:
+# For arcface_r50 or arcface_r100:
+# - MS1M-RetinaFace
+#
+# For arcface_r50_onnx orarcface_r100_onnx:
+# - MS1Mv3
+#
+# For adaface_ir18, adaface_ir50, adaface_ir101:
+# - webface4m
+# - webface12m
+backbone_trained_dataset: MS1Mv3
+
+#  0.1  0.5  1  10
+alpha: 1
+
+
+z_dim: 128
+
+
+PF: UB
+
+
+# python -m utils.tools.run_mine_on_embs_labels

@@ -1,0 +1,182 @@
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/morph_embeddings_latest.hf
+Embeddings key: adaface_ir18_webface4m
+Attribute key: gender
+Estimated entropy (train set): 0.619084649689883
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.6078435182571411
+Estimated mutual information (test set): 0.6213740706443787
+
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/morph_embeddings_latest.hf
+Embeddings key: adaface_ir50_webface4m
+Attribute key: gender
+Estimated entropy (train set): 0.619084649689883
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.6073232293128967
+Estimated mutual information (test set): 0.6217356324195862
+
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/morph_embeddings_latest.hf
+Embeddings key: adaface_ir101_webface12m
+Attribute key: gender
+Estimated entropy (train set): 0.619084649689883
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.6048983335494995
+Estimated mutual information (test set): 0.6214874386787415
+
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/morph_embeddings_latest.hf
+Embeddings key: adaface_ir101_webface12m
+Attribute key: race
+Estimated entropy (train set): 0.9241567089490581
+Estimated entropy (test set): 0.9338681592002629
+Estimated mutual information (train set): 0.872622013092041
+Estimated mutual information (test set): 0.9159221053123474
+
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/morph_embeddings_latest.hf
+Embeddings key: adaface_ir50_webface4m
+Attribute key: race
+Estimated entropy (train set): 0.9241567089490581
+Estimated entropy (test set): 0.9338681592002629
+Estimated mutual information (train set): 0.8720628619194031
+Estimated mutual information (test set): 0.9091213941574097
+
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/morph_embeddings_latest.hf
+Embeddings key: adaface_ir18_webface4m
+Attribute key: race
+Estimated entropy (train set): 0.9241567089490581
+Estimated entropy (test set): 0.9338681592002629
+Estimated mutual information (train set): 0.8696409463882446
+Estimated mutual information (test set): 0.9102839231491089
+
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/fairface_latest_ir_18.hf
+Embeddings key: adaface_ir18_webface4m
+Attribute key: gender
+Estimated entropy (train set): 0.9995489122343153
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.9308603405952454
+Estimated mutual information (test set): 0.968532383441925
+
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/fairface_latest_ir_18.hf
+Embeddings key: adaface_ir18_webface4m
+Attribute key: race
+Estimated entropy (train set): 2.517633009755398
+Estimated entropy (test set): 2.515873772468916
+Estimated mutual information (train set): 2.0997085571289062
+Estimated mutual information (test set): 2.405418872833252
+
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/fairface_latest_ir_50.hf
+Embeddings key: adaface_ir50_webface4m
+Attribute key: gender
+Estimated entropy (train set): 0.9995489122343153
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.9329016804695129
+Estimated mutual information (test set): 0.9688672423362732
+
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/fairface_latest_ir_50.hf
+Embeddings key: adaface_ir50_webface4m
+Attribute key: race
+Estimated entropy (train set): 2.517633009755398
+Estimated entropy (test set): 2.515873772468916
+Estimated mutual information (train set): 2.113544225692749
+Estimated mutual information (test set): 2.4091877937316895
+
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/fairface_latest_ir_101.hf
+Embeddings key: adaface_ir101_webface12m
+Attribute key: gender
+Estimated entropy (train set): 0.9995489122343153
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.934463381767273
+Estimated mutual information (test set): 0.969025194644928
+
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/fairface_latest_ir_101.hf
+Embeddings key: adaface_ir101_webface12m
+Attribute key: race
+Estimated entropy (train set): 2.517633009755398
+Estimated entropy (test set): 2.515873772468916
+Estimated mutual information (train set): 2.1519408226013184
+Estimated mutual information (test set): 2.4174082279205322
+
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/fairface_latest.hf
+Embeddings key: arcface_r50
+Attribute key: gender
+Estimated entropy (train set): 0.9995489122343153
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.8920263051986694
+Estimated mutual information (test set): 0.9620958566665649
+
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/fairface_latest.hf
+Embeddings key: arcface_r50
+Attribute key: race
+Estimated entropy (train set): 2.517633009755398
+Estimated entropy (test set): 2.515873772468916
+Estimated mutual information (train set): 1.9524352550506592
+Estimated mutual information (test set): 2.35532546043396
+
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/fairface_latest.hf
+Embeddings key: arcface_r100
+Attribute key: gender
+Estimated entropy (train set): 0.9995489122343153
+Estimated entropy (test set): 0.9996402448641175
+Estimated mutual information (train set): 0.8899345993995667
+Estimated mutual information (test set): 0.9548062682151794
+
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/fairface_latest.hf
+Embeddings key: arcface_r100
+Attribute key: race
+Estimated entropy (train set): 2.517633009755398
+Estimated entropy (test set): 2.515873772468916
+Estimated mutual information (train set): 1.9491323232650757
+Estimated mutual information (test set): 2.34867262840271
+
+
+
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/morph_latest.hf
+Embeddings key: arcface_r50
+Attribute key: gender
+Estimated entropy (train set): 0.619084649689883
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.6000950336456299
+Estimated mutual information (test set): 0.6203790903091431
+
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/morph_latest.hf
+Embeddings key: arcface_r50
+Attribute key: race
+Estimated entropy (train set): 0.9371374056743235
+Estimated entropy (test set): 0.9418047799937806
+Estimated mutual information (train set): 0.8658179640769958
+Estimated mutual information (test set): 0.9103538990020752
+
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/morph_latest.hf
+Embeddings key: arcface_r100
+Attribute key: gender
+Estimated entropy (train set): 0.619084649689883
+Estimated entropy (test set): 0.6215197391477512
+Estimated mutual information (train set): 0.5971512198448181
+Estimated mutual information (test set): 0.6181207299232483
+
+Loading method: dataset
+Dataset path: /path/to/prototype_exp/img_proj_emb/datasets/morph_latest.hf
+Embeddings key: arcface_r100
+Attribute key: race
+Estimated entropy (train set): 0.9371374056743235
+Estimated entropy (test set): 0.9418047799937806
+Estimated mutual information (train set): 0.8681660890579224
+Estimated mutual information (test set): 0.9051721096038818
+
