@@ -10,7 +10,7 @@ The deep variational PF models are trained via a six-step alternating block coor
 
 $$
 \large
-\mathop{\max}_{\boldsymbol{\phi}, \boldsymbol{\theta}, \boldsymbol{\xi}} \mathbb{E}_{P_{\mathsf{D}}(\mathbf{X})} \left[ \mathbb{E}_{P_{\boldsymbol{\phi}} (\mathbf{Z} \mid \mathbf{X})} \left[ \log P_{\boldsymbol{\theta}} (\mathbf{X} \! \mid \! \mathbf{Z} ) \right]  \right]-\alpha   \mathbb{E}_{P_{\mathbf{S}, \mathbf{X}}} \left[  \mathbb{E}_{P_{\boldsymbol{\phi}} \left( \mathbf{Z} \mid \mathbf{X} \right) } \left[ \log P_{\boldsymbol{\xi}}  \left( \mathbf{S} \! \mid \! \mathbf{Z} \right) \right] \right]
+\mathop{\max}_{\boldsymbol{\phi}, \boldsymbol{\theta}, \boldsymbol{\xi}} \mathbb{E}_{P_{\mathsf{D}}(\mathbf{X})} \left[ \mathbb{E}_{P_{\boldsymbol{\phi}} (\mathbf{Z} \mid \mathbf{X})} \left[ \log P_{\boldsymbol{\theta}} (\mathbf{X}   \mid   \mathbf{Z} ) \right]  \right]-\alpha   \mathbb{E}_{P_{\mathbf{S}, \mathbf{X}}} \left[  \mathbb{E}_{P_{\boldsymbol{\phi}} \left( \mathbf{Z} \mid \mathbf{X} \right) } \left[ \log P_{\boldsymbol{\xi}}  \left( \mathbf{S}   \mid   \mathbf{Z} \right) \right] \right]
 $$
 
 <br>
