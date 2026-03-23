@@ -16,7 +16,7 @@
 
 ## Configuration
 
-Understanding and modifying configurations is key to using this project. For an in-depth guide on configurations, see the [Configuration Guide](utils/config/README.md).
+Understanding and modifying configurations is key to using this project. For an in-depth guide on configurations, see the [Configuration Guide](https://github.com/BehroozRazeghi/DeepPrivacyFunnelModel/blob/main/utils/config/README.md).
 
 
 
@@ -134,7 +134,7 @@ python3 main.py
 
 ## Inference Procedure
 
-This section outlines the steps necessary to initialize and execute the inference engine of the framework, which is designed to compute obfuscated embeddings or perform reconstruction/generation tasks. We integrate trained DVPF encoder-decoder pairs **as plug-and-play modules within the processing pipelines of AdaFace and ArcFace models**.  For more details on these models, see [here](./fr_experiments/README.md). 
+This section outlines the steps necessary to initialize and execute the inference engine of the framework, which is designed to compute obfuscated embeddings or perform reconstruction/generation tasks. We integrate trained DVPF encoder-decoder pairs **as plug-and-play modules within the processing pipelines of AdaFace and ArcFace models**.  For more details on these models, see [here](https://github.com/BehroozRazeghi/DeepPrivacyFunnelModel/blob/main/fr_experiments/README.md). 
 
 ### Configuration
 
@@ -250,7 +250,7 @@ python3 -m utils.tools.run_mine_on_embs_labels
 ```
 
 ## Face Recognition Experiments
-For detailed documentation of the face recognition (FR) experiments presented in the paper, please refer to the [README.md](./fr_experiments/README.md) in the FR experiments directory.
+For detailed documentation of the face recognition experiments presented in the paper, please refer to the [README.md](https://github.com/BehroozRazeghi/DeepPrivacyFunnelModel/blob/main/fr_experiments/README.md) in the FR experiments directory.
 
 
 ## paths
